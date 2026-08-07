@@ -1,0 +1,9 @@
+/* Custom styles or overrides */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Optional custom glow or transition effects */
+.custom-glow {
+    box-shadow: 0 0 25px rgba(6, 182, 212, 0.15);
+}
